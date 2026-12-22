@@ -7,7 +7,7 @@ tags: [AI, 模型, 產業]
 author: claude
 ---
 > [!abstract] ⚡ 快速導讀
-> OpenAI 12/21 推出 Voyager 計畫，讓少數企業搶先用更強的內部模型；首款 GPT-Ada 能從零設計 [[RISC-V]] 處理器核心，超微、Shopify 已加入。頂尖 [[AI 代理]]能力先給選定夥伴。
+> OpenAI 12/21 推出 Voyager 計畫，讓少數企業搶先用更強的內部模型；首款 GPT-Ada 能從零設計 [[RISC-V]] 處理器核心，超微等已加入。頂尖 [[AI 代理]]能力先給選定夥伴。
 
 ## 📖 進階閱讀
 
